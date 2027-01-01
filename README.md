@@ -1,6 +1,6 @@
 # EcoVision AI: Smart Waste Detection & Classification System
 
-## Group Members (BSAI, 3rd Semester)
+## Group 8 Members (BSAI, 3rd Semester)
 
 | Name | Roll No. |
 |---|---|
